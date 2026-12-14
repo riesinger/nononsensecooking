@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/gohugoio/hugo:v0.172.2 AS builder
+FROM ghcr.io/gohugoio/hugo:v0.172.3 AS builder
 USER root
 WORKDIR /src
 COPY . .
